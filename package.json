@@ -48,7 +48,7 @@
       "@semantic-release/github"
     ]
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "overrides": {
     "@ideal-postcodes/address-finder": {
       "@ideal-postcodes/jsutil": "~7.4.3"
